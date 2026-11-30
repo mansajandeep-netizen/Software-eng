@@ -1,0 +1,5 @@
+name,category,type,price,calories,size,description
+Veg Burger,veg,burger,8,450,,Veg Burger with a grilled vegetable patty
+Veg Pizza,veg,pizza,14,900,Medium,"Veg Pizza with peppers, olives and mushrooms"
+Non-Veg Burger,non-veg,burger,10,650,,Non-Veg Burger with a beef patty
+Non-Veg Pizza,non-veg,pizza,16,1100,Large,Non-Veg Pizza with pepperoni and chicken
