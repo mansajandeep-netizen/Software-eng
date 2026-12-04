@@ -1,0 +1,14 @@
+name,type,parent,position,salary
+NovaTech,Department,,,
+Engineering,Department,NovaTech,,
+Backend Team,Department,Engineering,,
+Frontend Team,Department,Engineering,,
+Sales,Department,NovaTech,,
+Alice Brown,Employee,NovaTech,CEO,15000
+Frank Moore,Employee,Engineering,Engineering Manager,10500
+Ben Lee,Employee,Backend Team,Backend Developer,8200
+Carla Diaz,Employee,Backend Team,Database Administrator,7900
+Daniel Kim,Employee,Frontend Team,Frontend Developer,7600
+Ella Novak,Employee,Frontend Team,UI Designer,6800
+Grace Hall,Employee,Sales,Sales Manager,9000
+Henry Scott,Employee,Sales,Sales Representative,5400
